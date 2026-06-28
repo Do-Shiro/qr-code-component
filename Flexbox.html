@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+        }
+
+        nav {
+            background: #333;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        nav h1 {
+            color: white;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>MonSite</h1>
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+          <div class="conteneur">
+    <div class="carte">
+        <h2>HTML</h2>
+        <p>La structure de base de toute page web.</p>
+    </div>
+    <div class="carte">
+        <h2>CSS</h2>
+        <p>Le style et la mise en page de tes pages.</p>
+    </div>
+    <div class="carte">
+        <h2>JavaScript</h2>
+        <p>L'interactivité et la logique côté client.</p>
+    </div>
+    <div class="carte">
+        <h2>PHP</h2>
+        <p>La logique côté serveur et les bases de données.</p>
+    </div>
+</div>
+</body>
+</html>
